@@ -1,0 +1,158 @@
+!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eternal with you RE</title>
+  <style>
+    body,
+    html {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(circle at center, #1b2735 0%, #090a0f 100%);
+      overflow: hidden;
+      /* Keeps the galaxy contained */
+      font-family: 'Arial', sans-serif;
+    }
+
+    /* The twinkling stars */
+    .star {
+      position: absolute;
+      background: white;
+      border-radius: 50%;
+      opacity: 0.5;
+      animation: twinkle var(--duration) infinite;
+    }
+
+    /* The floating hearts */
+    .heart {
+      position: absolute;
+      color: #ff4d6d;
+      font-size: 20px;
+      filter: drop-shadow(0 0 5px #ff4d6d);
+      animation: float var(--duration) ease-in-out infinite;
+    }
+
+    /* The floating pictures */
+    .photo-star {
+      position: absolute;
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      border: 2px solid rgba(255, 255, 255, 0.5);
+      object-fit: cover;
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+      animation: float var(--duration) ease-in-out infinite;
+      z-index: 10;
+      transition: transform 0.3s;
+    }
+
+    .photo-star:hover {
+      transform: scale(1.5);
+      z-index: 100;
+    }
+
+    .central-message {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      color: white;
+      z-index: 1000;
+      pointer-events: none;
+    }
+
+    h1 {
+      font-size: 3rem;
+      text-shadow: 0 0 20px #ff4d6d;
+      margin: 0;
+    }
+
+    p {
+      font-style: italic;
+      opacity: 0.8;
+    }
+
+    @keyframes twinkle {
+
+      0%,
+      100% {
+        opacity: 0.3;
+      }
+
+      50% {
+        opacity: 1;
+      }
+    }
+
+    @keyframes float {
+
+      0%,
+      100% {
+        transform: translateY(0) rotate(0deg);
+      }
+
+      50% {
+        transform: translateY(-20px) rotate(10deg);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="central-message">
+    <h1>Roy Roy's Galaxy</h1>
+    <p>You are the center of my universe</p>
+  </div>
+
+  <script>
+    const body = document.body;
+    // 1. Create Stars
+    for (let i = 0; i < 150; i++) {
+      let star = document.createElement('div');
+      star.className = 'star';
+      let size = Math.random() * 3 + 'px';
+      star.style.width = size;
+      star.style.height = size;
+      star.style.top = Math.random() * 100 + 'vh';
+      star.style.left = Math.random() * 100 + 'vw';
+      star.style.setProperty('--duration', (Math.random() * 3 + 2) + 's');
+      body.appendChild(star);
+    }
+    // 2. Create Floating Hearts
+    for (let i = 0; i < 30; i++) {
+      let heart = document.createElement('div');
+      heart.className = 'heart';
+      heart.innerHTML = '❤';
+      heart.style.top = Math.random() * 100 + 'vh';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.setProperty('--duration', (Math.random() * 5 + 4) + 's');
+      body.appendChild(heart);
+    }
+    // 3. Create Picture Stars 
+    // REPLACE THESE URLS WITH YOUR OWN LINKS
+    const images = [photo_2026 - 04 - 23 _21 - 28 - 21, photo_2026 - 04 - 23 _21 - 28 - 15, photo_2026 - 01 - 05 _15 - 37 - 12, photo_2026 - 01 - 05 _15 - 37 - 12, photo_2025 - 12 - 06 _01 - 19 - 02, photo_2026 - 04 - 23 _22 - 19 - 46, photo_2025 - 12 - 06 _00 - 56 - 42, photo_2025 - 11 - 22 _14 - 03 - 34, photo_2025 - 11 - 22 _13 - 42 - 18,
+      'https://via.placeholder.com/150',
+      'https://via.placeholder.com/150',
+      'https://via.placeholder.com/150'
+    ];
+    images.forEach(url => {
+      let img = document.createElement('img');
+      img.className = 'photo-star';
+      img.src = url;
+      img.style.top = Math.random() * 80 + 10 + 'vh';
+      img.style.left = Math.random() * 80 + 10 + 'vw';
+      img.style.setProperty('--duration', (Math.random() * 6 + 5) + 's');
+      body. < iframe src = "Yhttps://youtu.be/OHp9LBj-LaE?si=4FUdMZt2oyiGORvWautoplay=1"
+      style = "display:none" > < /iframe>;
+    });
+  </script>
+</body>
+
+</html>
+<h1>👋 Hello World!</h1>
